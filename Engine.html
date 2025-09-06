@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PM Internship Recommendation Engine</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="engine.css">
+<meta name="description" content="AI-Powered Internship Recommendation Engine for PM Internship Scheme" />
+</head>
+<body>
+<header>
+  <h1 id="headerTitle">PM Internship Recommendation Engine</h1>
+  <button class="lang-toggle" id="toggleLang" style="position:absolute; top:20px; right:20px; padding:10px 20px; font-size:16px; font-weight:bold; border:2px solid #0072ff; border-radius:8px; cursor:pointer;">हिन्दी</button>
+</header>
+
+<div class="container">
+  <h2 id="formTitle">Find Your Internship</h2>
+  <form id="internshipForm">
+    <label id="labelEducation" for="education">Education</label>
+    <select id="education" required>
+      <option value="">Select</option>
+      <option value="btech">B.Tech</option>
+      <option value="mba">MBA</option>
+      <option value="ba">BA</option>
+      <option value="diploma">Diploma</option>
+    </select>
+
+    <label id="labelSkills" for="skills">Skills</label>
+    <input type="text" id="skills" placeholder="e.g., Python, Marketing" required>
+
+    <label id="labelSector" for="sector">Preferred Sector</label>
+    <select id="sector" required>
+      <option value="">Select</option>
+      <option value="it">IT / Software</option>
+      <option value="management">Management</option>
+      <option value="education">Education</option>
+      <option value="healthcare">Healthcare</option>
+    </select>
+
+    <label id="labelLocation" for="location">Preferred Location</label>
+    <input type="text" id="location" placeholder="e.g., Delhi, Rural Area" required>
+
+    <button id="submitBtn" type="submit">Get Recommendations</button>
+  </form>
+
+  <div class="results" id="results"></div>
+</div>
+<script src="Engine.js"></script>
+</body>
+</html>

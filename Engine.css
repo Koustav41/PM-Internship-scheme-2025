@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif; background:#f9f9f9; margin:0;
+  }
+  header {
+    background:#0072ff; color:#fff; text-align:center; padding:1rem; position:relative;
+  }
+  .lang-toggle {
+    position:absolute; top:20px; right:20px; background:#fff; border:2px solid #0072ff;
+    color:#0072ff; padding:10px 20px; border-radius:8px; cursor:pointer; font-size:16px; font-weight:bold;
+  }
+  .container {
+    max-width:600px; margin:20px auto; background:#fff; padding:20px;
+    border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1);
+  }
+  h2 { text-align:center; margin-bottom:20px; color:#333; }
+  label { font-weight:bold; display:block; margin-top:15px; }
+  input, select, button {
+    width:100%; padding:10px; margin-top:8px; border:1px solid #ccc; border-radius:5px;
+  }
+  button { background:#0072ff; color:#fff; font-size:16px; cursor:pointer; margin-top:20px; }
+  button:hover { background:#005ace; }
+  .results { margin-top:30px; }
+  .card {
+    background:#f4f9ff; border:1px solid #d6e6ff; border-radius:8px;
+    padding:15px; margin-bottom:15px; display:flex; align-items:flex-start;
+  }
+  .icon-box {
+    font-size:28px; color:#0072ff; margin-right:12px; flex-shrink:0;
+  }
+  .card-content h3 { margin:0; color:#0072ff; font-size:18px; }
+  .card-content p { margin:5px 0; color:#333; font-size:14px; }
